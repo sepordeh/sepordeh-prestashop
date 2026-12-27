@@ -1,6 +1,6 @@
 # Sepordeh Payment Module for PrestaShop
 
-[Sepordeh](https://sepordeh.com) payment gateway for PrestaShop. Designed for 1.6, 1.7, 8 and 9 (not yet fully tested on all versions).
+[Sepordeh](https://sepordeh.com) payment gateway for PrestaShop. Designed for 1.6, 1.7, 8 and 9 .
 
 ## Features
 - Direct gateway and Sandbox mode
