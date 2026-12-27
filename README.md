@@ -14,4 +14,3 @@
 2. Upload and install it in the PrestaShop module manager.
 3. Enter your merchant code in the module settings.
 
-For Sandbox mode, set `SANDBOX_MERCHANT` in `sepordeh.php`.
